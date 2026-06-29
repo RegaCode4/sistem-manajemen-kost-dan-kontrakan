@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Manajemen Kos & Kontrakan",
+  "description": "Sistem Manajemen Kos & Kontrakan (KostKu) - Landing page premium dan pencarian kamar kos/kontrakan secara real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
